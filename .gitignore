@@ -1,7 +1,35 @@
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
+
+# Credentials
 *.pem
 .env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Terraform plan files
+*.tfplan
+
+# Python cache
+__pycache__/
+
+# Local Ansible inventory (contains AWS resource IDs)
+ansible/inventory/hosts.ini
